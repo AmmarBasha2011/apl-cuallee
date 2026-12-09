@@ -1,20 +1,20 @@
 {
-  "name": "cuallee",
-  "package": "cuallee",
-  "version": "1.0.0",
-  "title": "مكتبة cuallee — مكتبة cuallee للغة APL للغة APL",
-  "description": "مكتبة cuallee للغة APL. كلمات عربية للغة APL تلف حزمة cuallee.",
-  "entry": "cuallee_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cuallee"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cuallee"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cuallee"
+ "name": "cuallee",
+ "package": "cuallee",
+ "version": "1.0.0",
+ "title": "مكتبة cuallee للغة APL",
+ "description": "مكتبة cuallee للغة APL. كلمات عربية للغة APL تلف حزمة cuallee.",
+ "entry": "cuallee_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cuallee"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cuallee"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cuallee"
 }
